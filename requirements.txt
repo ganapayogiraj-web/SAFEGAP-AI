@@ -1,0 +1,5 @@
+﻿opencv-python==5.1.0
+numpy==2.5.5
+streamlit==1.68.0
+ultralytics==8.4.234
+lap==0.5.14

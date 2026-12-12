@@ -1,0 +1,23 @@
+﻿# Virtual environment (never commit)
+venv/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Model weights & large media/outputs
+models/*.pt
+models/*.onnx
+data/output_videos/*
+!data/output_videos/.gitkeep
+!data/input_videos/.gitkeep
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
